@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="azul_fondo">#14617F</color>
+    <color name="azul_primario">#14617F</color>
+    <color name="azul_oscuro">#0B3C52</color>
+    <color name="fondo_claro">#F2F5F7</color>
+    <color name="texto_principal">#1F2933</color>
+    <color name="texto_secundario">#66727F</color>
+    <color name="borde">#C9D2DA</color>
+    <color name="rojo_error">#B3261E</color>
+</resources>
